@@ -2,6 +2,6 @@
 FROM python:3.11-slim
 WORKDIR /app
 EXPOSE 4444
-RUN pip install --no-cache-dir pycryptodomex
+RUN pip install --no-cache-dir pycryptodome
 COPY server.py .
 CMD ["python", "server.py"]
